@@ -1,0 +1,73 @@
+h1 {
+    color: white;
+    text-align: center;
+}
+
+p {
+    color: white;
+    text-align: left;
+    margin: 10px 0;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+nav {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-family: Arial;
+    color: rgb(255, 252, 60);
+}
+
+body {
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-family:'Arial';
+    background: linear-gradient(120deg, #0099ff, rgb(68, 0, 255), rgb(119, 0, 255));
+    background-size: 400% 400%;
+    animation: gradientMove 6s ease-in-out infinite;
+    margin: 0;
+    padding: 10px;
+    text-align: left;
+    background-attachment: fixed;
+}
+
+nav {
+    text-align: center;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.dog {
+    float: left;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    background: white;
+    box-shadow: 0 0 5px;
+    transition: 0.3s;
+}
+
+hr {
+    display: none;
+}
