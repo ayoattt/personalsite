@@ -1,115 +1,75 @@
 h1 {
-    font-size: 24px;
-    letter-spacing: 1px;
-    font-family: Arial;
-    text-align: center;
-    color: rgb(255, 255, 255);
+    color: black;
+    font-family: "ms sans serif";
 }
 
 h2 {
-    font-weight: bold;
-    font-size: 20px;
-    letter-spacing: 1px;
-    font-family: Arial;
-    text-align: center;
-    color: rgb(255, 255, 255);
+    color: black;
+    font-family: "ms sans serif";
 }
 
 h3 {
-    font-weight: bold;
-    font-size: 20px;
-    letter-spacing: 1px;
-    font-family: Arial;
-    text-align: center;
-    color: rgb(255, 255, 255);
+    color: black;
+    font-family: "ms sans serif";
 }
 
 p {
-    display: inline-block;
-    margin: 10px;
-    padding: 5px;
-    font-size: 16px;
-    letter-spacing: 1px;
-    font-family: Arial;
-    text-align: center;
-    color: rgb(255, 255, 255);
-}
-
-ul, ol {
-    font-size: 16px;
-    letter-spacing: 1px;
-    font-family: Arial;
-    display: table;
-    margin: 0 auto;
-    padding-left: 20px;
-    text-align: left;
-    color: white;
+    color: black;
+    font-family: "ms sans serif";
 }
 
 a {
-    text-decoration: none;
-    font-size: 16px;
-    letter-spacing: 1px;
-    font-family: Arial;
-    color: rgb(255, 252, 60);
+    color: blue;
+    font-family: "times new roman";
 }
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
 
 body {
-    font-size: 16px;
-    letter-spacing: 1px;
-    font-family:'Arial';
-    background: linear-gradient(120deg, #0099ff, rgb(68, 0, 255), rgb(119, 0, 255));
-    background-size: 400% 400%;
-    animation: gradientMove 6s ease-in-out infinite;
-    margin: 0;
-    padding: 10px;
-    text-align: center;
-    min-height: auto;
-    background-attachment: fixed;
+    background: lightgray;
 }
 
-nav {
-    text-align: center;
+button:active {
+    background: #A0A0A0;
+    color: white;
+    border-color: #404040;
+    border-style: solid;
+    border-radius: 0px;
+    padding: 5px 10px;
 }
 
-@keyframes gradientMove {
-    0% {
-        background-position: 0% 50%;
+button {
+    background: #C0C0C0;
+    color: black;
+    border-color: white #404040 #404040 white;
+    border-style: solid;
+    border-radius: 0px;
+    padding: 5px 10px;
+}
+
+.box {
+    border: 2px solid black;
+    padding: 5px 10px;
+    margin: 10px;
+    background: #C0C0C0;
+    color: #404040;
+    border-color: white #404040 #404040 white;
+    border-radius: 0px;
+    border-style: solid;
+    box-shadow: 2px 2px 5px #888;
+    display: inline-block;
+    img {
+        width: 400px;
+        height: 250px;
     }
-
-    50% {
-        background-position: 100% 50%;
-    }
-
-    100% {
-        background-position: 0% 50%;
-    }
 }
 
-.entry-screen {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background: linear-gradient(120deg, #0099ff, rgb(68, 0, 255), rgb(119, 0, 255));
-    background-size: 400% 400%;
-    animation: gradientMove 6s ease-in-out infinite;
-    padding: 20px;
-}
-
-.entry-screen button {
-    padding: 12px 25px;
-    border: 1px solid white;
-    border-radius: 8px;
-    background: white;
-    color: blue;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-#site-content[hidden] {
-    display: none;
+.box:hover {
+    box-shadow: 4px 4px 10px #888;
+    border-color: #404040;
+    background: #f0f0f0;
 }
